@@ -1,0 +1,5 @@
+question,LR_chi2,df,p_value,holm_p,reject_at_0.05
+RQ1 Time of day (incl. interaction),5085.234799379252,12,0.0,0.0,True
+RQ2 Weather,450.7429136172832,7,3.075486317206141e-93,6.150972634412282e-93,True
+RQ3 Driver age (incl. interaction),1663.9711778743495,12,0.0,0.0,True
+RQ4 Time × age interaction,158.15949472639295,9,1.7909653332303808e-29,1.7909653332303808e-29,True

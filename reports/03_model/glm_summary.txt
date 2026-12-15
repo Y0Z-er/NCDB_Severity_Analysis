@@ -1,0 +1,39 @@
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:           ['y1', 'y2']   No. Observations:                 2646
+Model:                            GLM   Df Residuals:                     2622
+Model Family:                Binomial   Df Model:                           23
+Link Function:                  Logit   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -4932.8
+Date:                Tue, 15 Dec 2026   Deviance:                       2927.1
+Time:                        01:38:38   Pearson chi2:                 2.99e+03
+No. Iterations:                     8   Pseudo R-squ. (CS):             0.9211
+Covariance Type:            nonrobust                                         
+==================================================================================================================================================================================
+                                                                                                                     coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                                                         -4.4261      0.019   -234.647      0.000      -4.463      -4.389
+C(time_group, Treatment(reference='Morning'))[T.Afternoon]                                                        -0.1051      0.024     -4.340      0.000      -0.153      -0.058
+C(time_group, Treatment(reference='Morning'))[T.Evening]                                                           0.4879      0.025     19.519      0.000       0.439       0.537
+C(time_group, Treatment(reference='Morning'))[T.Overnight]                                                         1.1785      0.028     41.989      0.000       1.123       1.234
+C(age_group, Treatment(reference='25-44'))[T.0-24]                                                                 0.0368      0.030      1.213      0.225      -0.023       0.096
+C(age_group, Treatment(reference='25-44'))[T.45-64]                                                                0.3106      0.030     10.233      0.000       0.251       0.370
+C(age_group, Treatment(reference='25-44'))[T.65+]                                                                  0.7008      0.044     15.840      0.000       0.614       0.788
+C(weather, Treatment(reference='Clear'))[T.Cloudy]                                                                 0.1847      0.017     10.727      0.000       0.151       0.218
+C(weather, Treatment(reference='Clear'))[T.Freezing precipitation]                                                 0.0007      0.070      0.009      0.992      -0.137       0.138
+C(weather, Treatment(reference='Clear'))[T.Limited visibility]                                                     0.4959      0.035     14.284      0.000       0.428       0.564
+C(weather, Treatment(reference='Clear'))[T.Other]                                                                  0.2758      0.104      2.649      0.008       0.072       0.480
+C(weather, Treatment(reference='Clear'))[T.Rain]                                                                  -0.1824      0.020     -8.914      0.000      -0.223      -0.142
+C(weather, Treatment(reference='Clear'))[T.Snow]                                                                  -0.0636      0.024     -2.703      0.007      -0.110      -0.017
+C(weather, Treatment(reference='Clear'))[T.Strong wind]                                                            0.4950      0.079      6.290      0.000       0.341       0.649
+C(time_group, Treatment(reference='Morning'))[T.Afternoon]:C(age_group, Treatment(reference='25-44'))[T.0-24]     -0.2289      0.040     -5.750      0.000      -0.307      -0.151
+C(time_group, Treatment(reference='Morning'))[T.Evening]:C(age_group, Treatment(reference='25-44'))[T.0-24]       -0.2536      0.040     -6.386      0.000      -0.331      -0.176
+C(time_group, Treatment(reference='Morning'))[T.Overnight]:C(age_group, Treatment(reference='25-44'))[T.0-24]     -0.1868      0.043     -4.372      0.000      -0.271      -0.103
+C(time_group, Treatment(reference='Morning'))[T.Afternoon]:C(age_group, Treatment(reference='25-44'))[T.45-64]     0.0878      0.039      2.230      0.026       0.011       0.165
+C(time_group, Treatment(reference='Morning'))[T.Evening]:C(age_group, Treatment(reference='25-44'))[T.45-64]      -0.0022      0.042     -0.053      0.958      -0.084       0.079
+C(time_group, Treatment(reference='Morning'))[T.Overnight]:C(age_group, Treatment(reference='25-44'))[T.45-64]    -0.1928      0.052     -3.707      0.000      -0.295      -0.091
+C(time_group, Treatment(reference='Morning'))[T.Afternoon]:C(age_group, Treatment(reference='25-44'))[T.65+]       0.1253      0.056      2.254      0.024       0.016       0.234
+C(time_group, Treatment(reference='Morning'))[T.Evening]:C(age_group, Treatment(reference='25-44'))[T.65+]        -0.2783      0.066     -4.218      0.000      -0.408      -0.149
+C(time_group, Treatment(reference='Morning'))[T.Overnight]:C(age_group, Treatment(reference='25-44'))[T.65+]      -0.4597      0.111     -4.126      0.000      -0.678      -0.241
+year_centered                                                                                                     -0.0119      0.001    -12.490      0.000      -0.014      -0.010
+==================================================================================================================================================================================
