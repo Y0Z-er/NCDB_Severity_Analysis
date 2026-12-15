@@ -1,0 +1,85 @@
+year,exclusion,count
+1999,Invalid collision attributes,3665
+1999,No motor driver,3883
+1999,Retained,135575
+1999,Unknown/invalid driver age,8192
+2000,Invalid collision attributes,3736
+2000,No motor driver,3936
+2000,Retained,138960
+2000,Unknown/invalid driver age,9206
+2001,Invalid collision attributes,3552
+2001,No motor driver,4153
+2001,Retained,134513
+2001,Unknown/invalid driver age,9220
+2002,Invalid collision attributes,3860
+2002,No motor driver,4116
+2002,Retained,139085
+2002,Unknown/invalid driver age,9354
+2003,Invalid collision attributes,4175
+2003,No motor driver,4587
+2003,Retained,134753
+2003,Unknown/invalid driver age,9465
+2004,Invalid collision attributes,3968
+2004,No motor driver,4971
+2004,Retained,129773
+2004,Unknown/invalid driver age,8876
+2005,Invalid collision attributes,4445
+2005,No motor driver,5255
+2005,Retained,129512
+2005,Unknown/invalid driver age,8899
+2006,Invalid collision attributes,4436
+2006,No motor driver,5226
+2006,Retained,126711
+2006,Unknown/invalid driver age,8730
+2007,Invalid collision attributes,4092
+2007,No motor driver,5322
+2007,Retained,123397
+2007,Unknown/invalid driver age,8259
+2008,Invalid collision attributes,3427
+2008,No motor driver,5202
+2008,Retained,113282
+2008,Unknown/invalid driver age,7853
+2009,Invalid collision attributes,3136
+2009,No motor driver,5227
+2009,Retained,109754
+2009,Unknown/invalid driver age,7339
+2010,Invalid collision attributes,2971
+2010,No motor driver,5619
+2010,Retained,109503
+2010,Unknown/invalid driver age,7543
+2011,Invalid collision attributes,2613
+2011,No motor driver,5458
+2011,Retained,105578
+2011,Unknown/invalid driver age,10550
+2012,Invalid collision attributes,2707
+2012,No motor driver,5400
+2012,Retained,111266
+2012,Unknown/invalid driver age,5309
+2013,Invalid collision attributes,2396
+2013,No motor driver,5218
+2013,Retained,109506
+2013,Unknown/invalid driver age,5012
+2014,Invalid collision attributes,2145
+2014,No motor driver,4971
+2014,Retained,103044
+2014,Unknown/invalid driver age,6132
+2015,Invalid collision attributes,2246
+2015,No motor driver,5625
+2015,Retained,106520
+2015,Unknown/invalid driver age,5159
+2016,Invalid collision attributes,2335
+2016,No motor driver,5618
+2016,Retained,105379
+2016,Unknown/invalid driver age,4989
+2017,Invalid collision attributes,2164
+2017,No motor driver,4528
+2017,Retained,102918
+2017,Unknown/invalid driver age,4802
+2018,Invalid collision attributes,2168
+2018,No motor driver,4870
+2018,Retained,99756
+2018,Unknown/invalid driver age,4540
+2019,Invalid collision attributes,1958
+2019,No motor driver,4767
+2019,Retained,93584
+2019,Unknown/invalid driver age,4321

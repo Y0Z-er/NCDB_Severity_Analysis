@@ -1,0 +1,23 @@
+{
+  "raw_person_rows": 7326713,
+  "exact_duplicate_person_rows": 1596,
+  "deduplicated_person_rows": 7325117,
+  "invalid_collision_key_person_rows": 0,
+  "valid_key_person_rows": 7325117,
+  "valid_key_motor_driver_rows": 4586706,
+  "invalid_codes_by_field_person_rows": {
+    "C_SEV": 0,
+    "C_HOUR": 70573,
+    "C_WTHR": 106319,
+    "P_AGE": 492836,
+    "P_USER": 250222
+  },
+  "collision_exclusion_counts": {
+    "Unknown/invalid driver age": 153750,
+    "No motor driver": 103952,
+    "Invalid collision attributes": 66195,
+    "Retained": 2462369
+  },
+  "distinct_valid_keys": 2786266,
+  "retained_collisions": 2462369
+}
