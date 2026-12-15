@@ -1,0 +1,2 @@
+train_collisions,test_collisions,test_fatal,test_prevalence,train_prevalence,roc_auc,average_precision,brier,baseline_brier,log_loss,accuracy_at_0.5,all_nonfatal_accuracy,precision_at_0.5,recall_at_0.5,f1_at_0.5,tn,fp,fn,tp
+1969329,493040,7824,0.015868895018659745,0.016088220911792798,0.6268099946603587,0.027476251950513578,0.01555477321441919,0.015617121293393897,0.07979940664654889,0.9841311049813403,0.9841311049813403,0.0,0.0,0.0,485216,0,7824,0
